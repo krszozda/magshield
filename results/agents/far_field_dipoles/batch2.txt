@@ -1,0 +1,6 @@
+loop_R1.5	150	0	[{"radius":1.5,"current":1.0,"center":[0,0,0],"normal":[0,0,1]}]
+loop_R1.2	150	0	[{"radius":1.2,"current":1.0,"center":[0,0,0],"normal":[0,0,1]}]
+helmholtz_R2.0	150	0	[{"radius":2.0,"current":1.0,"center":[0,0,-1.0],"normal":[0,0,1]},{"radius":2.0,"current":1.0,"center":[0,0,1.0],"normal":[0,0,1]}]
+pair_R1.5_z2.0	150	0	[{"radius":1.5,"current":1.0,"center":[0,0,-2.0],"normal":[0,0,1]},{"radius":1.5,"current":1.0,"center":[0,0,2.0],"normal":[0,0,1]}]
+equatorial_R1.0_x2.2	150	0	[{"radius":1.0,"current":1.0,"center":[2.2,0,0],"normal":[0,0,1]}]
+nested_inner_heavy	150	0	[{"radius":1.2,"current":1.0,"center":[0,0,0],"normal":[0,0,1]},{"radius":1.8,"current":0.3,"center":[0,0,0],"normal":[0,0,1]},{"radius":2.6,"current":0.15,"center":[0,0,0],"normal":[0,0,1]}]

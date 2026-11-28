@@ -1,0 +1,8 @@
+c_mirror_only_exact          n=150 feas=True  gap=1.054 sep=4.000 peak=16.46T  mag=+0.003  abs=+0.032  T_transp=[0.13, 0.61, 0.86, 0.98, 0.99, 1.0, 1.0]  t=3s
+c_helm_only_x1               n=150 feas=True  gap=0.779 sep=0.800 peak=11.47T  mag=+0.003  abs=+0.049  T_transp=[0.04, 0.45, 0.81, 0.96, 0.99, 1.0, 1.0]  t=7s
+b_mirror_dominant            n=150 feas=True  gap=0.401 sep=1.148 peak=16.18T  mag=+0.003  abs=+0.133  T_transp=[0.16, 0.42, 0.87, 0.98, 0.99, 1.0, 1.0]  t=16s
+c_helm_tight_x6              n=150 feas=True  gap=0.401 sep=0.700 peak=13.33T  mag=+0.002  abs=+0.124  T_transp=[0.16, 0.41, 0.79, 0.97, 1.0, 1.0, 1.0]  t=19s
+b_small_caps_x4              n=300 feas=True  gap=0.401 sep=1.148 peak=13.99T  mag=+0.002  abs=+0.094  T_transp=[0.18, 0.37, 0.74, 0.97, 1.0, 1.0, 1.0]  t=19s
+c_helm_x6                    n=300 feas=True  gap=0.401 sep=0.800 peak=11.07T  mag=+0.004  abs=+0.119  T_transp=[0.15, 0.34, 0.81, 0.94, 0.99, 1.0, 1.0]  t=20s
+ref                          n=300 feas=True  gap=0.401 sep=1.148 peak= 5.88T  mag=+0.002  abs=+0.131  T_transp=[0.3, 0.42, 0.68, 0.96, 1.0, 1.0, 1.0]  t=28s
+c_helm_only_x1               n=300 feas=True  gap=0.779 sep=0.800 peak=11.47T  mag=+0.003  abs=+0.046  T_transp=[0.07, 0.47, 0.82, 0.94, 1.0, 1.0, 1.0]  t=7s

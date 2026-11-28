@@ -1,0 +1,18 @@
+[tool.ruff]
+line-length = 160
+target-version = "py311"
+# results/agents/ holds the archived one-off scripts of the design-exploration agents (25 Nov 2026);
+# they are kept as a record of the negative result, not maintained as code.
+extend-exclude = ["results/agents"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "B"]
+# Style choices of this code base, not defects:
+#   E501 long lines (tables and formulas), E702 several short statements per line,
+#   E741 single-letter physics names (l, I), E731 lambdas for integrands,
+#   B905 zip without strict (Python 3.9 compatible call sites), B007 unused loop indices,
+#   B023 closures that are called inside the same loop iteration.
+ignore = ["E501", "E702", "E741", "E731", "B905", "B007", "B023"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

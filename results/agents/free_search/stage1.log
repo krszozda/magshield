@@ -1,0 +1,38 @@
+rejects: {'sphere': 13, 'overlap': 6, 'drawn': 37}
+rand02 5 radial peak 11.51
+rand04 5 radial peak 10.07
+rand06 5 radial peak 12.37
+rand10 3 random peak 10.95
+rand13 5 random peak 14.51
+rand17 6 radial peak 12.03
+rand18 4 tangential peak 11.22
+rand19 5 random peak 10.72
+rand20 3 random peak 14.45
+rand21 3 radial peak 11.37
+rand22 4 tangential peak 12.92
+rand23 3 radial peak 15.27
+rand25 5 radial peak 9.96
+rand28 5 radial peak 13.05
+rand32 6 radial peak 8.93
+rand33 5 radial peak 10.01
+rand34 3 tangential peak 15.04
+rand36 3 random peak 12.33
+free_search/rand02           feas=True  peak= 11.51 T mag=+0.002 abs=+0.060 (8 s)
+free_search/rand04           feas=True  peak= 10.07 T mag=+0.001 abs=+0.032 (10 s)
+free_search/rand06           feas=True  peak= 12.37 T mag=+0.001 abs=+0.084 (8 s)
+free_search/rand10           feas=True  peak= 10.95 T mag=+0.001 abs=+0.011 (15 s)
+free_search/rand13           feas=True  peak= 14.51 T mag=+0.001 abs=+0.044 (15 s)
+free_search/rand17           feas=True  peak= 12.03 T mag=+0.001 abs=+0.079 (11 s)
+free_search/rand18           feas=True  peak= 11.22 T mag=+0.000 abs=+0.043 (12 s)
+free_search/rand19           feas=True  peak= 10.72 T mag=+0.000 abs=+0.036 (12 s)
+free_search/rand20           feas=True  peak= 14.45 T mag=+0.000 abs=+0.014 (9 s)
+free_search/rand21           feas=True  peak= 11.37 T mag=+0.003 abs=+0.044 (5 s)
+free_search/rand22           feas=True  peak= 12.92 T mag=+0.000 abs=+0.029 (14 s)
+free_search/rand23           feas=True  peak= 15.27 T mag=+0.002 abs=+0.040 (5 s)
+free_search/rand25           feas=True  peak=  9.96 T mag=+0.001 abs=+0.062 (8 s)
+free_search/rand28           feas=True  peak= 13.05 T mag=+0.000 abs=+0.047 (8 s)
+free_search/rand32           feas=True  peak=  8.93 T mag=+0.001 abs=+0.072 (10 s)
+free_search/rand33           feas=True  peak= 10.01 T mag=+0.001 abs=+0.038 (11 s)
+free_search/rand34           feas=True  peak= 15.04 T mag=+0.000 abs=+0.023 (9 s)
+free_search/rand36           feas=True  peak= 12.33 T mag=+0.003 abs=+0.060 (9 s)
+batch wall time 39 s

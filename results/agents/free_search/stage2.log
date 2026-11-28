@@ -1,0 +1,9 @@
+rejects: {'drawn': 5}
+free_search/rand21_re300     feas=True  peak= 11.37 T mag=+0.002 abs=+0.068 (6 s)
+free_search/rand36_re300     feas=True  peak= 12.33 T mag=+0.001 abs=+0.038 (13 s)
+free_search/rand21_p0        feas=True  peak= 11.46 T mag=+0.004 abs=+0.091 (8 s)
+free_search/rand21_p1        feas=True  peak= 11.65 T mag=+0.002 abs=+0.046 (10 s)
+free_search/rand21_p2        feas=True  peak= 11.11 T mag=+0.003 abs=+0.076 (15 s)
+free_search/rand36_p0        feas=True  peak= 12.37 T mag=+0.001 abs=+0.049 (17 s)
+free_search/rand36_p1        feas=True  peak= 12.69 T mag=+0.001 abs=+0.042 (15 s)
+batch wall time 24 s

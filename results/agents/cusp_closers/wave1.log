@@ -1,0 +1,15 @@
+b_small_caps_x8              n=150 feas=True  gap=0.401 sep=1.148 peak=15.72T  mag=+0.002  abs=+0.128  T_transp=[0.16, 0.43, 0.79, 0.98, 0.99, 1.0, 1.0]  t=18s
+b_caps_x3                    n=150 feas=True  gap=0.401 sep=1.148 peak= 8.57T  mag=+0.002  abs=+0.136  T_transp=[0.27, 0.39, 0.57, 0.97, 1.0, 1.0, 1.0]  t=19s
+b_small_caps_x4              n=150 feas=True  gap=0.401 sep=1.148 peak=13.99T  mag=+0.003  abs=+0.139  T_transp=[0.16, 0.33, 0.67, 0.97, 0.99, 1.0, 1.0]  t=19s
+b_small_caps_anti_x4         n=150 feas=True  gap=0.401 sep=1.148 peak=13.98T  mag=+0.001  abs=+0.136  T_transp=[0.29, 0.44, 0.71, 0.98, 1.0, 1.0, 1.0]  t=20s
+c_helm_x6                    n=150 feas=True  gap=0.401 sep=0.800 peak=11.07T  mag=+0.003  abs=+0.150  T_transp=[0.12, 0.37, 0.75, 0.96, 0.99, 1.0, 1.0]  t=21s
+c_mirror_only                n=150 feas=True  gap=1.054 sep=4.000 peak=16.46T  mag=+0.002  abs=+0.033  T_transp=[0.13, 0.61, 0.86, 0.98, 0.99, 1.0, 1.0]  t=5s
+b_caps_anti                  n=150 feas=True  gap=0.401 sep=1.148 peak= 5.91T  mag=+0.002  abs=+0.144  T_transp=[0.26, 0.45, 0.71, 0.96, 1.0, 1.0, 1.0]  t=25s
+ref                          n=150 feas=True  gap=0.401 sep=1.148 peak= 5.88T  mag=+0.001  abs=+0.139  T_transp=[0.33, 0.41, 0.69, 0.97, 1.0, 1.0, 1.0]  t=28s
+d_tilt30                     n=150 feas=True  gap=0.400 sep=1.036 peak= 6.87T  mag=+0.001  abs=+0.134  T_transp=[0.57, 0.79, 0.89, 0.97, 1.0, 1.0, 1.0]  t=20s
+d_tilt60                     n=150 feas=True  gap=0.400 sep=0.673 peak= 7.12T  mag=+0.001  abs=+0.123  T_transp=[0.39, 0.71, 0.92, 0.99, 0.99, 1.0, 1.0]  t=21s
+d_tilt45_caps                n=150 feas=True  gap=0.400 sep=0.889 peak= 5.86T  mag=+0.002  abs=+0.165  T_transp=[0.19, 0.38, 0.64, 0.95, 1.0, 1.0, 1.0]  t=24s
+a_pump2_dip                  n=150 feas=True  gap=0.531 sep=0.769 peak= 5.43T  mag=+0.002  abs=+0.190  T_transp=[0.39, 0.58, 0.85, 0.95, 1.0, 1.0, 1.0]  t=36s
+a_pump2_cusp                 n=150 feas=True  gap=0.531 sep=0.769 peak= 5.42T  mag=+0.002  abs=+0.184  T_transp=[0.43, 0.74, 0.85, 0.97, 1.0, 1.0, 1.0]  t=34s
+a_pump3_x3                   n=150 feas=True  gap=0.401 sep=0.652 peak= 8.80T  mag=+0.001  abs=+0.198  T_transp=[0.28, 0.56, 0.83, 0.99, 1.0, 1.0, 1.0]  t=34s
+DONE

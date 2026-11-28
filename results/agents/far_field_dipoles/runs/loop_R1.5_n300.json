@@ -1,0 +1,195 @@
+{
+ "label": "far_field_dipoles/loop_R1.5_n300",
+ "energy_mj": 100.0,
+ "n_loops": 1,
+ "conductor_radius_m": 0.1,
+ "habitat_field_max_t": 3.909579911399476,
+ "habitat_field_mean_t": 2.507600021996749,
+ "habitat_field_center_t": 2.4756856122089275,
+ "crew_field_ok": false,
+ "current_scale": 5910264.037650631,
+ "currents_A": [
+  5910264.037650631
+ ],
+ "sphere_gap_m": 0.3999999999999997,
+ "min_conductor_separation_m": Infinity,
+ "geometry_ok": true,
+ "peak_conductor_field_t": 13.787256982671492,
+ "field_ok": true,
+ "feasible": true,
+ "virial_mass_cfrp_kg": 200.0,
+ "rigidities_tm": [
+  0.1,
+  0.21544346900318834,
+  0.46415888336127786,
+  1.0,
+  2.1544346900318834,
+  4.6415888336127775,
+  10.0
+ ],
+ "absorb": {
+  "transmission": [
+   0.61,
+   0.78,
+   0.8233333333333334,
+   0.91,
+   0.97,
+   0.96,
+   0.9566666666666667
+  ],
+  "ci95": [
+   [
+    0.5537485675123909,
+    0.6634699787748842
+   ],
+   [
+    0.7297473816630526,
+    0.8231725543409205
+   ],
+   [
+    0.7761675875054312,
+    0.8623232909753473
+   ],
+   [
+    0.8722229888603474,
+    0.9374097745740417
+   ],
+   [
+    0.9439774605957181,
+    0.9841381462680938
+   ],
+   [
+    0.9313957876817327,
+    0.9769726786105086
+   ],
+   [
+    0.927282534081179,
+    0.974503552020539
+   ]
+  ],
+  "coil_hits": [
+   0,
+   0,
+   0,
+   0,
+   4,
+   12,
+   13
+  ],
+  "trapped": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flux_weighted_transmission": 0.9586009788121985,
+  "dose_weighted_transmission": 0.9576432632600379,
+  "spe_king1972": {
+   "spectrum": "king1972",
+   "fluence_weighted_transmission": 0.881945833701173,
+   "integral_fluence_above_e_min_cm2": 16803396219.541773,
+   "median_energy_mev": 28.328665284406153,
+   "dose_weighted_transmission": 0.8661458064868852
+  }
+ },
+ "transparent": {
+  "transmission": [
+   0.61,
+   0.78,
+   0.8233333333333334,
+   0.91,
+   0.9766666666666667,
+   1.0,
+   1.0
+  ],
+  "ci95": [
+   [
+    0.5537485675123909,
+    0.6634699787748842
+   ],
+   [
+    0.7297473816630526,
+    0.8231725543409205
+   ],
+   [
+    0.7761675875054312,
+    0.8623232909753473
+   ],
+   [
+    0.8722229888603474,
+    0.9374097745740417
+   ],
+   [
+    0.9526280274818696,
+    0.9886523397629893
+   ],
+   [
+    0.9873570285785234,
+    1.0
+   ],
+   [
+    0.9873570285785234,
+    1.0
+   ]
+  ],
+  "coil_hits": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "trapped": [
+   1,
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "flux_weighted_transmission": 0.9944619402239764,
+  "dose_weighted_transmission": 0.9922953928986702,
+  "spe_king1972": {
+   "spectrum": "king1972",
+   "fluence_weighted_transmission": 0.8823940719240619,
+   "integral_fluence_above_e_min_cm2": 16803396219.541773,
+   "median_energy_mev": 28.328665284406153,
+   "dose_weighted_transmission": 0.8663171498645554
+  }
+ },
+ "absorbing_reduction": 0.0423567367399621,
+ "spe_absorbing_reduction": 0.13385419351311478,
+ "magnetic_only_reduction": 0.007704607101329808,
+ "spe_magnetic_only_reduction": 0.13368285013544456,
+ "wall_time_s": 9.653101921081543,
+ "params": {
+  "name": "loop_R1.5_n300",
+  "n_samples": 300,
+  "use_grid": false,
+  "loops": [
+   {
+    "radius": 1.5,
+    "current": 1.0,
+    "center": [
+     0,
+     0,
+     0
+    ],
+    "normal": [
+     0,
+     0,
+     1
+    ]
+   }
+  ],
+  "n_segments": 120,
+  "wire_radius": 0.1,
+  "seed": 0
+ }
+}
